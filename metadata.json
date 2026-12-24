@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "Viktor"
+            }
+        ],
+        "BugReportUrl": "https://github.com/Nagorodniy/hermes-agent-plasmoid/issues",
+        "Category": "System",
+        "Description": "Dashboard widget for Hermes Agent: gateway status, model, today's token usage and recent chats.",
+        "Description[ru]": "Панель Hermes Agent для рабочего стола KDE: статус шлюза, модель, расход токенов за сегодня и последние чаты.",
+        "EnabledByDefault": true,
+        "Icon": "hermes",
+        "Id": "org.viktor.hermesagent",
+        "License": "GPL-3.0-or-later",
+        "Name": "Hermes Agent",
+        "Version": "1.0.0",
+        "Website": "https://github.com/Nagorodniy/hermes-agent-plasmoid"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

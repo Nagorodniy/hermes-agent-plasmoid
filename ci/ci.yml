@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install gettext
+        run: sudo apt-get update && sudo apt-get install -y gettext
+
+      - name: Validate package
+        run: |
+          python3 tools/check.py
+          msgfmt --check -o /dev/null po/ru.po
+
+      - name: Build .plasmoid
+        run: python3 tools/build.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: org.viktor.hermesagent.plasmoid
+          path: dist/*.plasmoid
+          if-no-files-found: error

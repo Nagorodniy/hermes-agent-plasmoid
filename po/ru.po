@@ -1,0 +1,138 @@
+# Russian translation for the Hermes Agent plasmoid.
+# Copyright (C) 2026 Viktor
+# This file is distributed under the same license as the plasmoid (GPL-3.0-or-later).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.viktor.hermesagent 1.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Nagorodniy/hermes-agent-plasmoid/issues\n"
+"POT-Creation-Date: 2026-12-24 17:30+0200\n"
+"PO-Revision-Date: 2026-12-24 17:30+0200\n"
+"Last-Translator: Viktor <Nagorodniy@users.noreply.github.com>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "updated %1"
+msgstr "обновлено %1"
+
+msgid "now"
+msgstr "сейчас"
+
+msgid "%1 min"
+msgstr "%1 мин"
+
+msgid "%1 h"
+msgstr "%1 ч"
+
+msgid "%1 d"
+msgstr "%1 дн"
+
+msgid "%1 msgs"
+msgstr "%1 сообщ."
+
+msgid "%1 tokens"
+msgstr "%1 токенов"
+
+msgid "Hermes Agent not found in %1"
+msgstr "Hermes Agent не найден в %1"
+
+msgid "Hermes state.db not found in %1"
+msgstr "state.db Hermes не найден в %1"
+
+msgid "No data: %1"
+msgstr "Нет данных: %1"
+
+msgid "No chats yet"
+msgstr "Пока нет чатов"
+
+msgid "%1 · online"
+msgstr "%1 · онлайн"
+
+msgid "Gateway is not running"
+msgstr "Шлюз не запущен"
+
+msgid "Working"
+msgstr "Работает"
+
+msgid "Online"
+msgstr "Онлайн"
+
+msgid "Offline"
+msgstr "Офлайн"
+
+msgid "TOKENS"
+msgstr "ТОКЕНЫ"
+
+msgid "CACHE"
+msgstr "КЭШ"
+
+msgid "SESSIONS"
+msgstr "СЕССИИ"
+
+msgid "today"
+msgstr "за сегодня"
+
+msgid "total %1"
+msgstr "всего %1"
+
+msgid "Input: %1 · Output: %2 · Total: %3"
+msgstr "Вход: %1 · Выход: %2 · Всего: %3"
+
+msgid "%1 reads"
+msgstr "%1 чтений"
+
+msgid "Cache hit rate: %1 · %2 tokens read from cache"
+msgstr "Доля попаданий в кэш: %1 · %2 токенов из кэша"
+
+msgid "Chats today: %1 · total: %2"
+msgstr "Чатов сегодня: %1 · всего: %2"
+
+msgid "RECENT CHATS"
+msgstr "ПОСЛЕДНИЕ ЧАТЫ"
+
+msgid "Open Hermes"
+msgstr "Открыть Hermes"
+
+msgid "Chat in terminal (hermes chat)"
+msgstr "Чат в терминале (hermes chat)"
+
+msgid "Refresh data"
+msgstr "Обновить данные"
+
+msgid "Untitled"
+msgstr "Без названия"
+
+msgid "Active now"
+msgstr "Активен сейчас"
+
+msgid "chat"
+msgstr "чат"
+
+# Configuration dialog
+msgid "Refresh:"
+msgstr "Обновление:"
+
+msgid "%1 s"
+msgstr "%1 с"
+
+msgid "Recent chats:"
+msgstr "Последние чаты:"
+
+msgid "Show list"
+msgstr "Показывать список"
+
+msgid "Number of chats:"
+msgstr "Количество чатов:"
+
+msgid "Hermes home:"
+msgstr "Каталог Hermes:"
+
+msgid "~/.hermes (default)"
+msgstr "~/.hermes (по умолчанию)"
